@@ -43,7 +43,9 @@ Measured on R36S (dArkOS) in performance mode (CPU 1512 MHz · GPU 600 MHz · RA
 | Dead or Alive (English) (2M) | 58 | 59 |
 | Deep Fear (Europe) — **BIOS NEEDED · multi-disc** | 60 | 30 |
 | Die Hard Arcade (Europe) | 59 | 30 |
+| Die Hard Trilogy (Europe) (En,Fr,De,Es,It,Sv) | 34 | 15 |
 | DoDonPachi (Japan) | 60 | 61 |
+| Dragon Ball Z - Shinbutouden (Japan) | 60 | 61 |
 | Dragon Ball Z - The Legend (English v1.01) | 60 | 31 |
 | DRAGON_FORCE | 59.7 | 30.4 |
 | Dungeons & Dragons Collection (Japan) (Tower of Doom) | 59.9 | 60.9 |
@@ -124,6 +126,7 @@ Measured on R36S (dArkOS) in performance mode (CPU 1512 MHz · GPU 600 MHz · RA
 | TAROMARU | 59.9 | 60.9 |
 | Tennis Arena (Japan) | 60 | - |
 | Terry Pratchett's Discworld (Europe) (En,Fr,De,Es,It) | 60 | 61 |
+| The Need for Speed (Europe) (En,De) | 60 | 30 |
 | Three Dirty Dwarves (Europe) | 60 | - |
 | Thunder Force Gold Pack 2 (Japan) (Rev A) | 60 | - |
 | Thunder Force V (Japan) | 59 | 57 |
