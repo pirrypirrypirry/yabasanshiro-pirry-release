@@ -48,6 +48,7 @@ Measured on R36S (dArkOS) in performance mode (CPU 1512 MHz · GPU 600 MHz · RA
 | Dragon Ball Z - Shinbutouden (Japan) | 60 | 61 |
 | Dragon Ball Z - The Legend (English v1.01) | 60 | 31 |
 | DRAGON_FORCE | 59.7 | 30.4 |
+| Duke Nukem 3D (USA) | 60 | 31 |
 | Dungeons & Dragons Collection (Japan) (Tower of Doom) | 59.9 | 60.9 |
 | Elevator Action^2 - Returns (Japan) | 60 | - |
 | Enemy Zero (Europe) — **BIOS NEEDED · multi-disc** | 60.0 | 27.6 |
@@ -94,7 +95,9 @@ Measured on R36S (dArkOS) in performance mode (CPU 1512 MHz · GPU 600 MHz · RA
 | Power Drift (English) | 59.4 | 30.3 |
 | Princess Crown (Japan) (1M) (English) | 60 | 61 |
 | Radiant Silvergun (Japan) | 60 | 61 |
+| Rayman (Europe) (EnFrDe) (6S) | 60 | 61 |
 | Sakura Taisen (Japan) (2 discs, .m3u) — **1.6.1: intro no longer slows down** | 60 | 60 |
+| Sakura Wars 1 (English v2.1.1) — **multi-disc** | 60 | 61 |
 | Salamander Deluxe Pack Plus (Japan) | 60 | - |
 | Saturn Bomberman (Europe) | 59.8 | 60.8 |
 | SATURN BOMBERMAN FIGHT | 59.8 | 30.5 |
@@ -106,9 +109,11 @@ Measured on R36S (dArkOS) in performance mode (CPU 1512 MHz · GPU 600 MHz · RA
 | Sega Worldwide Soccer '98 - Club Edition (Europe) (En,Fr,Es) | 59.2 | 30.1 |
 | Sengoku Blade - Sengoku Ace Episode II (Japan) — **multi-disc** | 59.8 | 60.8 |
 | Shienryuu (Japan) | 60 | 60 |
+| Shining Force III Scenario 1 (v5.5 Ferreiro Ajustado) | 60 | - |
 | Shining Force III Scenario 2 (English v25.1) | 60 | - |
 | Shining Force III Scenario 3 (English v25.1) | 60 | 30 |
 | SHINING_THE_HOLY_ARK | 59.7 | 29.8 |
+| Shining Wisdom (Europe) | 59 | 15 |
 | Shinobi Legions (USA) | 60 | - |
 | Shinobi X - 60Hz Hack (v1.0a) | 60 | - |
 | Shinobi-X - Shin Shinobi Den (Europe) | 59.7 | 60.8 |
@@ -124,6 +129,7 @@ Measured on R36S (dArkOS) in performance mode (CPU 1512 MHz · GPU 600 MHz · RA
 | Steep Slope Sliders (Europe) | 60 | 31 |
 | Story of Thor 2, The (Europe) | 59.6 | 60.7 |
 | TAROMARU | 59.9 | 60.9 |
+| Tecmo World Cup '98 v10 — **BIOS NEEDED** | 55 | 56 |
 | Tennis Arena (Japan) | 60 | - |
 | Terry Pratchett's Discworld (Europe) (En,Fr,De,Es,It) | 60 | 61 |
 | The Need for Speed (Europe) (En,De) | 60 | 30 |
